@@ -1,0 +1,21 @@
+{
+  "name": "ratstronaut",
+  "displayName": "Ratstronaut",
+  "description": "custom theme",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.105.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Ratstronaut Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Ratstronaut Theme-color-theme.json"
+      }
+    ]
+  }
+}
